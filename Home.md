@@ -1,3 +1,5 @@
+![](file:///home/pagalwhy/Pictures/Screenshot%20from%202018-09-30%2001-57-41.png)
+
 Welcome to the Unix-Shell-Programming-16CS33 wiki!
 
 Command Discription:
@@ -32,4 +34,8 @@ Tag	Description
 --	Treats all subsequent arguments as file names, even if they start with a dash. This is so you can handle files with names beginning with a dash, for example: bzip2 -- -myfilename.
 --repetitive-fast, 
 -repetitive-best	These flags are redundant in versions 0.9.5 and above. They provided some coarse control over the behaviour of the sorting algorithm in earlier versions, bzip now has an improved algorithm which renders these flags irrelevant.
+
+
+file:///home/pagalwhy/Pictures/Screenshot%20from%202018-09-30%2001-57-41.png
+
 
